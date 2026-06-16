@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Define our custom animation for the scanning UI */
+@theme {
+  --animate-spin-slow: spin 3s linear infinite;
+}
+
+/* Global styling */
+body {
+  @apply bg-slate-950 text-slate-50 min-h-screen overflow-x-hidden;
+  background-image: radial-gradient(circle at top right, #1e293b, #020617);
+}
